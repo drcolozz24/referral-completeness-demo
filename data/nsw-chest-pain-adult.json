@@ -14,7 +14,7 @@
   },
   "current_as_at": "10 September 2026",
   "last_verified": {
-    "date": "2026-10-07",
+    "date": "2026-11-02",
     "method": "Raw HTML downloaded from the live page and parsed by tests/fetch_nsw.py.",
     "result": "This file was built from that snapshot. The monthly check rebuilds it only when the comparison with the live NSW page is consistent.",
     "record_of_checks": "https://github.com/drcolozz24/referral-completeness-demo/blob/main/tests/fetched/CHECK-LOG.md"
